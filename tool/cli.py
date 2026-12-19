@@ -8,8 +8,8 @@ import setup
 def main():
     parser = argparse.ArgumentParser(
         prog='build',
-        description="Shader Builder: Wrapper for Lazurite, to build Newb Shader for RenderDragon",
-        epilog="GitHub: https://github.com/devendrn/newb-x-mcbe"
+        description="Shader Builder: Wrapper for Lazurite, to build Yae for RenderDragon",
+        epilog="GitHub: https://github.com/kitsunee02/yae"
     )
 
     profiles = ['android', 'windows', 'ios', 'multiplatform']

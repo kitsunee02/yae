@@ -113,9 +113,9 @@ def run(args):
 
     lp.print = _lp_print_override
     laz_ver = metadata.version('lazurite')
-    console.print(f"  [bold green]Newb Pack Builder[/] \n  [dim cyan]build tool: Lazurite {laz_ver}\n", style="")
+    console.print(f"  [bold green]Yae Pack Builder[/] \n  [dim cyan]build tool: Lazurite {laz_ver}\n", style="")
 
-    with open('src/newb/pack_config.toml', 'rb') as f:
+    with open('src/yae/pack_config.toml', 'rb') as f:
         try:
             pack_config = tomllib.load(f)
         except tomllib.TOMLDecodeError as e:
@@ -149,7 +149,11 @@ def run(args):
     if os.path.exists(pack_dir):
         shutil.rmtree(pack_dir)
     shutil.copytree('assets', pack_dir)
-
+    shutil.copy2(
+        "LICENSE",
+        os.path.join(pack_dir, "LICENSE")
+    )
+    
     pack_description: str = pack_config['description']
 
     patch_warning = "Only works with "

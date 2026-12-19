@@ -1,28 +1,37 @@
-name = "Newb Classic"
-version = [0, 16, 57]
+name = "Yae Classic"
+version = [0, 1, 0]
 min_supported_mc_version = [1, 26, 60]
 description = '''
 §c%w
-§7- An enchanced vanilla shader for Minecraft!
+§7- for Minecraft!
 %v
-§3https://newb-shader.devendrn.com/
 ''' # %w = patch warning, %v = version
-authors = ["devendrn"]
-url = "https://newb-shader.devendrn.com/"
-uuid = "95f774cf-4afa-73e7-a21a-72146307b1d2" # Use https://www.uuidgenerator.net/version4
+authors = ["kitsunee02"]
+url = "https://github.com/kitsunee02/yae"
+uuid = "0ba187be-2687-4c01-8712-471881f3073a" # Use https://www.uuidgenerator.net/version4
 materials = ["Actor", "ActorGlint", "ActorMultiTexture", "Clouds", "EndSky", "ItemInHandColor", "ItemInHandColorGlint", "ItemInHandTextured", "RenderChunk","Sky", "Stars", "SunMoon", "Weather"]
 
-[info] 
+[info]
 copyright = '''
-Copyright © 2026 %a, and "Newb Shader" Contributors
+Copyright © 2026 %a.
 
-This compiled "Newb Shader" resource pack (source code: https://github.com/devendrn/newb-x-mcbe under MIT License) is licensed under CC BY-ND 4.0 (https://creativecommons.org/licenses/by-nd/4.0/). Redistribute only unmodified copies with proper attribution to "Newb Shader" and variant creators (if any). Do not distribute derivatives.
+Yae is a modified project based on Newb X Legacy
+by devendrn and contributors.
 
-You can compile the shader from source and distribute the result under your own terms (compatible with the MIT License).
+The original source code is licensed under the MIT License.
+The original copyright and permission notice is preserved
+in the accompanying LICENSE file.
 
-Contact (Discord Server): https://discord.gg/newb-community-844591537430069279
-''' # %a = authors
+Yae-specific modifications are distributed under the
+MIT License, unless otherwise stated.
+'''
+
 credits = '''
+Original project: Newb X Legacy
+Original author: devendrn
+Original source: https://github.com/devendrn/newb-x-mcbe
+
+Yae project: https://github.com/kitsunee02/yae
 '''
 
 # subpacks are arranged in left to right order
