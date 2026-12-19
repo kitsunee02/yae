@@ -2,7 +2,7 @@ name: build-check
 
 on:
   pull_request:
-    branches: [main]
+    branches: [daydream]
   workflow_dispatch:
 
 jobs:
@@ -25,5 +25,5 @@ jobs:
         .\build.bat pack -p multiplatform -v 99 --no-zip
     - uses: actions/upload-artifact@v4
       with:
-        name: newb-x-multiplatform-pr
+        name: yae-multiplatform-pr
         path: ./build/pack-multiplatform

@@ -8,7 +8,7 @@ $output v_color0, v_fog, v_light, v_glintuv
 #include <bgfx_shader.sh>
 #include <MinecraftRenderer.Materials/TAAUtil.dragonh>
 #include <MinecraftRenderer.Materials/GlintUtil.dragonh>
-#include <newb/main.sh>
+#include <yae/main.sh>
 
 uniform vec4 FogControl;
 uniform vec4 FogColor;

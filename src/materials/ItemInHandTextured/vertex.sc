@@ -7,7 +7,7 @@ $output v_color0, v_fog, v_light, v_texcoord0, v_edgemap
 
 #include <bgfx_shader.sh>
 #include <MinecraftRenderer.Materials/TAAUtil.dragonh>
-#include <newb/main.sh>
+#include <yae/main.sh>
 
 uniform vec4 FogControl;
 uniform vec4 FogColor;

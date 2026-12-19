@@ -1,11 +1,11 @@
-name = "Yae Classic"
+name = "Yae"
 version = [0, 1, 0]
+archive_name = "yae"
 min_supported_mc_version = [1, 26, 60]
 description = '''
-§c%w
-§7- for Minecraft!
+§7A little world shaped by something unseen.
 %v
-''' # %w = patch warning, %v = version
+''' # %v = version
 authors = ["kitsunee02"]
 url = "https://github.com/kitsunee02/yae"
 uuid = "0ba187be-2687-4c01-8712-471881f3073a" # Use https://www.uuidgenerator.net/version4

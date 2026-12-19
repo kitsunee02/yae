@@ -41,7 +41,7 @@ jobs:
         .\build.bat pack -p windows -v ${{ inputs.subversion }} --no-zip
     - uses: actions/upload-artifact@v4
       with:
-        name: newb-x-windows-${{ inputs.subversion }}
+        name: yae-windows-${{ inputs.subversion }}
         path: ./build/pack-windows
   android:
     runs-on: ubuntu-latest
@@ -63,7 +63,7 @@ jobs:
         ./build.sh pack -p android -v ${{ inputs.subversion }} --no-zip
     - uses: actions/upload-artifact@v4
       with:
-        name: newb-x-android-${{ inputs.subversion }}
+        name: yae-android-${{ inputs.subversion }}
         path: ./build/pack-android
   ios:
     runs-on: ubuntu-latest
@@ -85,7 +85,7 @@ jobs:
         ./build.sh pack -p ios -v ${{ inputs.subversion }} --no-zip
     - uses: actions/upload-artifact@v4
       with:
-        name: newb-x-ios-${{ inputs.subversion }}
+        name: yae-ios-${{ inputs.subversion }}
         path: ./build/pack-ios
   multiplatform:
     runs-on: windows-2022
@@ -107,5 +107,5 @@ jobs:
         .\build.bat pack -p multiplatform -v ${{ inputs.subversion }} --no-zip
     - uses: actions/upload-artifact@v4
       with:
-        name: newb-x-multiplatform-${{ inputs.subversion }}
+        name: yae-multiplatform-${{ inputs.subversion }}
         path: ./build/pack-multiplatform

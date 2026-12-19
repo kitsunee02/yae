@@ -6,7 +6,7 @@ $output v_fog, v_occlusionUVHeight, v_texcoord0, v_texcoord1
 
 #include <bgfx_shader.sh>
 #include <MinecraftRenderer.Materials/FogUtil.dragonh>
-#include <newb/config.h>
+#include <yae/config.h>
 
 uniform vec4 Dimensions;
 uniform vec4 ViewPosition;

@@ -1,7 +1,7 @@
 $input v_fog, v_occlusionUVHeight, v_texcoord0, v_texcoord1
 
 #include <bgfx_shader.sh>
-#include <newb/main.sh>
+#include <yae/main.sh>
 
 uniform vec4 UVOffsetAndScale;
 uniform vec4 OcclusionHeightOffset;

@@ -141,8 +141,8 @@ def run(args):
     console.print("~ Build target", style="bold")
     console.print("  [dim]profile :", "[cyan]" + args.p)
 
-    pack_acr_name = "".join(filter(str.isupper, pack_name)).lower()
-    pack_acr_name = f"{pack_acr_name}-{pack_version}-{profile}"
+    archive_name: str = pack_config.get('archive_name', "".join(filter(str.isupper, pack_name)).lower())
+    pack_acr_name = f"{archive_name}-{pack_version}-{profile}"
     pack_dir = os.path.join('build', 'pack-' + args.p)
     mats_dir = os.path.join(pack_dir, 'renderer', 'materials')
 
@@ -156,17 +156,7 @@ def run(args):
     
     pack_description: str = pack_config['description']
 
-    patch_warning = "Only works with "
-    if profile == 'android':
-        patch_warning += "MB Loader"
-    if profile == 'ios':
-        patch_warning += "Minecraft with Hynis"
-    elif profile == 'windows':
-        patch_warning += "Wyvern Loader"
-    elif profile == 'multiplatform':
-        patch_warning += "MB Loader (Android) or Wyvern Loader (Windows) or Minecraft with Hynis (iOS)"
-
-    pack_description = pack_description.replace("%w", patch_warning).replace("%v", "v" + pack_version + "-" + args.p)
+    pack_description = pack_description.replace("%v", "v" + pack_version + "-" + args.p)
     pack_config['description'] = pack_description
     pack_manifest = create_pack_manifest(pack_config)
 

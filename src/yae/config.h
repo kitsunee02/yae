@@ -1,8 +1,8 @@
-#ifndef NL_CONFIG_H
-#define NL_CONFIG_H
+#ifndef YAE_CONFIG_H
+#define YAE_CONFIG_H
 
 /*
-  NEWB SHADER MAIN CONFIG
+  YAE SHADER MAIN CONFIG
   This part contains base configuration options for the shader.
 
   TOGGLES
@@ -218,7 +218,7 @@
 #define NL_LAVA_NOISE_SPEED 0.2  // 0.0 still ~ 0.8 fast
 
 /*
-  NEWB SHADER SUBPACK CONFIG
+  YAE SHADER SUBPACK CONFIG
   This part contains custom configuration options for each subpack.
 
   If a value is already defined,

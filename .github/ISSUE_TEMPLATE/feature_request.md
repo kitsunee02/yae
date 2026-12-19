@@ -7,8 +7,11 @@ assignees: ''
 
 ---
 
-**Describe the feature you'd like to see added to Newb Shader**
-A clear and concise description of what you want the feature to look like.
+**Describe the idea**
+A clear and concise description of the change you'd like to see.
+
+**Why would it be useful?**
+Explain the problem it would solve or the improvement it would bring.
 
 **Additional context**
-Add any other context or screenshots about the feature request here.
+Add any relevant details or references here.

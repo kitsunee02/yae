@@ -5,7 +5,7 @@
 #include <bgfx_shader.sh>
 
 #ifndef INSTANCING
-  #include <newb/main.sh>
+  #include <yae/main.sh>
   uniform vec4 TimeOfDay;
   uniform vec4 FogColor;
   uniform vec4 FogAndDistanceControl;

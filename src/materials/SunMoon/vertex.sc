@@ -4,8 +4,8 @@ $output v_texcoord0
 #include <bgfx_shader.sh>
 
 #ifndef INSTANCING
-  #include <newb/config.h>
-  #include <newb/functions/utils.h>
+  #include <yae/config.h>
+  #include <yae/functions/utils.h>
 
   uniform vec4 TimeOfDay;
 #endif

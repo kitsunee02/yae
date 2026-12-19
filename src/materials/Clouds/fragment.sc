@@ -1,11 +1,11 @@
 $input v_color0
-#include <newb/config.h>
+#include <yae/config.h>
 #if NL_CLOUD_TYPE >= 2
   $input v_color1, v_color2, v_dayFactor
 #endif
 
 #include <bgfx_shader.sh>
-#include <newb/main.sh>
+#include <yae/main.sh>
 
 uniform vec4 CameraPosition;
 

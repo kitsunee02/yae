@@ -9,7 +9,7 @@ $output v_color0, v_fog, v_light, v_texcoord0, v_edgemap, v_glintuv
 #include <MinecraftRenderer.Materials/DynamicUtil.dragonh>
 #include <MinecraftRenderer.Materials/TAAUtil.dragonh>
 #include <MinecraftRenderer.Materials/GlintUtil.dragonh>
-#include <newb/main.sh>
+#include <yae/main.sh>
 
 uniform vec4 OverlayColor;
 uniform vec4 TileLightColor;

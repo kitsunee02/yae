@@ -8,7 +8,7 @@ import setup
 def main():
     parser = argparse.ArgumentParser(
         prog='build',
-        description="Shader Builder: Wrapper for Lazurite, to build Yae for RenderDragon",
+        description="Yae Build Tools: project build and packaging utilities",
         epilog="GitHub: https://github.com/kitsunee02/yae"
     )
 
@@ -16,11 +16,11 @@ def main():
     profile_default = profiles[1 if os.name == 'nt' else 0]
 
     subparsers = parser.add_subparsers(help='sub-command', dest='subcommand')
-    pack_parser = subparsers.add_parser('pack', help="build shader pack")
+    pack_parser = subparsers.add_parser('pack', help="build Yae package")
     pack_parser.set_defaults(func=pack.run)
-    mats_parser = subparsers.add_parser('mats', help="build shader materials")
+    mats_parser = subparsers.add_parser('mats', help="compile materials")
     mats_parser.set_defaults(func=build.run)
-    setup_parser = subparsers.add_parser('setup', help="setup build tool")
+    setup_parser = subparsers.add_parser('setup', help="setup Yae build environment")
     setup_parser.set_defaults(func=setup.run)
 
     for p in [pack_parser, mats_parser]:

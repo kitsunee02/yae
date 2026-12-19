@@ -7,21 +7,21 @@ assignees: ''
 
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**Describe the issue**
+A clear and concise description of what happened.
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Set time to '....'
-3. Look at  '....'
-4. See error
+**Steps to reproduce**
+1. 
+2. 
+3. 
 
-**Screenshots**
-Add screenshots to help explain your problem.
+**Expected behavior**
+What did you expect to happen?
 
-**More info (please complete the following information):**
- - Variant name and version: [e.g. Newb X Legacy v15.58]
- - Minecraft Version: [e.g. 1.21.43]
- - Platform: [e.g. Android, Windows, iOS]
- - GPU (optional): [e.g. Adreno 505]
+**Actual behavior**
+What happened instead?
+
+**Environment**
+- Build/version:
+- Platform:
+- Additional details:

@@ -11,6 +11,7 @@ SHADERC_PATH = os.path.join('tool', 'data', 'shaderc')
 if os.name == 'nt':
     SHADERC_PATH += ".exe"
 SRC_MATERIALS_EG_PATH = os.path.join('tool', 'data', 'materials', 'Sky.material.json')
+MODULE_UUID = 'e44b1732-cb15-41e7-9e88-a4e78d01c85b'
 
 
 def print_styled_error(console: Console, log: str):
@@ -53,7 +54,7 @@ def create_pack_manifest(config: dict) -> dict:
         'modules': [
             {
                 'type': 'resources',
-                'uuid': '0ba187be-2687-4c01-8712-471881f3073a',
+                'uuid': MODULE_UUID,
                 'version': config['version']
             }
         ],
